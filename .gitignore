@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.pytest_cache/
+.DS_Store
+*.sqlite*
+*.db
+*.ckpt
+*.pth
+*.pt
+*.npz
+*.csv
+*.xlsx
+*.dcm
